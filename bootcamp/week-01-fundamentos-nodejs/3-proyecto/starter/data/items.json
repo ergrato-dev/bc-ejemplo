@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Item genérico 1", "category": "general", "stock": 4, "available": true },
+  { "id": 2, "name": "Item genérico 2", "category": "general", "stock": 10, "available": true }
+]
